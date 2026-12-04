@@ -1,49 +1,49 @@
 print("================")
 print("BIENVENIDO")
 print("================")
-
-# --- Verificación de contraseña ---
-while True:
-    contrasena = input("Ingresa la contraseña: ")
-    if contrasena == "6767":
-        print("Acceso concedido.")
-        break
-    else:
-        print("Contraseña incorrecta. Intenta de nuevo.")
-
-# --- Calculadora ---
 while True:
     print("")
-    print("¿Qué operación deseas realizar?")
+    print("¿Que operación deseas realizar?")
     print("1. Sumar")
     print("2. Restar")
-    print("3. Salir")
+    print("3. Multiplicar")
+    print("4. Dividir")
+    print("5. Potencia")
+    print("6. Raíz cuadrada")
+    print("7. Salir")
     print("----------------")
     opcion = input("Elige una opción: ")
-
     if opcion == "1":
-        try:
-            num1 = float(input("Ingresa el primer número: "))
-            num2 = float(input("Ingresa el segundo número: "))
-            print("")
-            print(f"El resultado de {num1} + {num2} es: {num1 + num2}")
-        except ValueError:
-            print("Error: ingresa solo números.")
-
+        num1 = float(input("Ingresa el primer número: "))
+        num2 = float(input("Ingresa el segundo número: "))
+        print("El resultado es:", num1 + num2)
     elif opcion == "2":
-        try:
-            num1 = float(input("Ingresa el primer número: "))
-            num2 = float(input("Ingresa el segundo número: "))
-            print("")
-            print(f"El resultado de {num1} - {num2} es: {num1 - num2}")
-        except ValueError:
-            print("Error: ingresa solo números.")
-
+        num1 = float(input("Ingresa el primer número: "))
+        num2 = float(input("Ingresa el segundo número: "))
+        print("El resultado es:", num1 - num2)
     elif opcion == "3":
-        print("")
+        num1 = float(input("Ingresa el primer número: "))
+        num2 = float(input("Ingresa el segundo número: "))
+        print("El resultado es:", num1 * num2)
+    elif opcion == "4":
+        num1 = float(input("Ingresa el primer número: "))
+        num2 = float(input("Ingresa el segundo número: "))
+        if num2 == 0:
+            print("Error: no se puede dividir entre 0.")
+        else:
+            print("El resultado es:", num1 / num2)
+    elif opcion == "5":
+        num1 = float(input("Ingresa la base: "))
+        num2 = float(input("Ingresa el exponente: "))
+        print("El resultado es:", num1 ** num2)
+    elif opcion == "6":
+        num1 = float(input("Ingresa el número: "))
+        if num1 < 0:
+            print("Error: no se puede sacar raíz de un número negativo.")
+        else:
+            print("El resultado es:", num1 ** 0.5)
+    elif opcion == "7":
         print("¡Hasta luego!")
         break
-
     else:
-        print("")
-        print("Opción inválida. Intenta de nuevo.")   
+        print("Opción inválida.")   
